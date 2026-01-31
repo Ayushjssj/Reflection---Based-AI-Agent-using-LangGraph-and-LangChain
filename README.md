@@ -1,4 +1,4 @@
-### Reflection-Based AI Agent using LangGraph and LangChain
+## Reflection-Based AI Agent using LangGraph and LangChain
 ### 🧠 Reflection-Based AI Agent using LangGraph + LangChain
 
 A reflection-driven AI agent system built using LangGraph, LangChain, and Google Gemini that iteratively improves content through critique–generation loops, with full observability using LangSmith.
@@ -20,6 +20,8 @@ AI generates content → critiques it → regenerates improved output.
  
 #### 🛑 Safe Termination Logic
  Prevents infinite loops via state-length-based stopping conditions.
+
+ ---
 
 ### 🏗 Architecture Overview:
 <pre>
@@ -129,6 +131,8 @@ You can:
 Generation → Reflection → Regeneration → Termination
 </pre>
 
+---
+
 ### 🧠 Key Learnings
 • LLMs perform better with iterative self-reflection<br>
 • Graph-based workflows are safer than agent loops<br>
@@ -146,6 +150,7 @@ Generation → Reflection → Regeneration → Termination
 • 🧰 Add tool calling (search, memory, RAG)<br>
 • 🧑‍🤝‍🧑 Multi-agent collaboration<br>
 • 📈 Cost optimization strategies
+---
 
 ### 👤 Author
 Ayush Pandey<br>
