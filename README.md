@@ -7,7 +7,7 @@ This project demonstrates how to build autonomous reasoning workflows instead of
 ### 🚀 Features
 
 ## 🔁 Reflection Loop
--AI generates content → critiques it → regenerates improved output.
+AI generates content → critiques it → regenerates improved output.
 
 ## 🧩 Graph-Based Orchestration (LangGraph)
  Explicit control flow using nodes, edges, and conditional termination.
@@ -55,13 +55,13 @@ basic_reflection_system/
 # -dotenv
 
 ### 🔧 Setup & Installation
-## 🧩 Prerequisites
+# 🧩 Prerequisites
 Make sure you have the following installed:
-## • Python 3.9+
-## • pip
-## • Git
-## • A Google Gemini API key
-## • A LangSmith account (for tracing & observability)
+# • Python 3.9+
+# • pip
+# • Git
+# • A Google Gemini API key
+# • A LangSmith account (for tracing & observability)
 
 ### 📥 Clone the Repository
 <pre>
@@ -70,13 +70,13 @@ cd langgraph-reflection-agent
 </pre>
 
 ### 🐍 Create & Activate Virtual Environment
-## Windows
+# Windows
 <pre>
 python -m venv venv
 venv\Scripts\activate
 </pre>
 
-## Mac / Linux
+# Mac / Linux
 <pre>
 python3 -m venv venv
 source venv/bin/activate
@@ -97,7 +97,7 @@ LANGSMITH_TRACING=true
 LANGSMITH_PROJECT=My First App
 </pre>
 
-## ⚠️ Never commit .env to GitHub.
+# ⚠️ Never commit .env to GitHub.
 
 
 ### ▶️ Running the Project
@@ -120,9 +120,9 @@ Improved, more viral revision
 ### 🔍 LangSmith Tracing
 This project is fully instrumented with LangSmith.
 You can:
-• Visualize LangGraph execution
-• Inspect prompt inputs/outputs
-• Monitor token usage & cost
+• Visualize LangGraph execution<br>
+• Inspect prompt inputs/outputs<br>
+• Monitor token usage & cost<br>
 • Debug failures (e.g., rate limits)
 
 ### 📸 Example trace:
@@ -131,30 +131,30 @@ Generation → Reflection → Regeneration → Termination
 </pre>
 
 ### 🧠 Key Learnings
-• LLMs perform better with iterative self-reflection
-• Graph-based workflows are safer than agent loops
-• Observability is critical for real-world AI systems
+• LLMs perform better with iterative self-reflection<br>
+• Graph-based workflows are safer than agent loops<br>
+• Observability is critical for real-world AI systems<br>
 • Token & quota limits must be handled explicitly
 
 ### ⚠️ Known Limitations
-• Free-tier Gemini API has strict rate limits
-• MessageGraph is deprecated (will migrate to StateGraph)
+• Free-tier Gemini API has strict rate limits<br>
+• MessageGraph is deprecated (will migrate to StateGraph)<br>
 • No retry/backoff logic yet
 
 ### 🔮 Future Improvements
-• ✅ Migrate to StateGraph (LangGraph v2-ready)
-• 🔄 Add retry & exponential backoff
-• 🧰 Add tool calling (search, memory, RAG)
-• 🧑‍🤝‍🧑 Multi-agent collaboration
+• ✅ Migrate to StateGraph (LangGraph v2-ready)<br>
+• 🔄 Add retry & exponential backoff<br>
+• 🧰 Add tool calling (search, memory, RAG)<br>
+• 🧑‍🤝‍🧑 Multi-agent collaboration<br>
 • 📈 Cost optimization strategies
 
 ### 👤 Author
-## Ayush Pandey
-## B.Tech CSE (AI & ML)
-## 📍 Kanpur, India
+# Ayush Pandey
+# B.Tech CSE (AI & ML)
+# 📍 Kanpur, India
 
-## GitHub: https://github.com/Ayushjssj
-## LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
+# GitHub: https://github.com/Ayushjssj
+# LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
 
-## ⭐ If you like this project
-## Give it a ⭐ on GitHub — it helps a lot!
+# ⭐ If you like this project
+# Give it a ⭐ on GitHub — it helps a lot!
