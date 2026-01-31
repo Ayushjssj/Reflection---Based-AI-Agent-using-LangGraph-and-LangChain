@@ -6,19 +6,19 @@ This project demonstrates how to build autonomous reasoning workflows instead of
 
 ### 🚀 Features
 
-## 🔁 Reflection Loop
+### 🔁 Reflection Loop
 AI generates content → critiques it → regenerates improved output.
 
-## 🧩 Graph-Based Orchestration (LangGraph)
+### 🧩 Graph-Based Orchestration (LangGraph)
  Explicit control flow using nodes, edges, and conditional termination.
 
-## 🧠 LLM-Powered Reasoning
+### 🧠 LLM-Powered Reasoning
  Uses gemini-2.5-flash for fast, high-quality generation and reflection.
 
-## 📊 Full Tracing with LangSmith
+### 📊 Full Tracing with LangSmith
  Inspect token usage, latency, errors, and graph execution paths.
-
-## 🛑 Safe Termination Logic
+ 
+### 🛑 Safe Termination Logic
  Prevents infinite loops via state-length-based stopping conditions.
 
 ### 🏗 Architecture Overview
@@ -31,8 +31,8 @@ graph TD
 </pre>
 
 ### Nodes
-*• Generate Node* → Produces content (Twitter-style tech post)
-*• Reflect Node* → Critiques and suggests improvements
+*• Generate Node* → Produces content (Twitter-style tech post)<br>
+*• Reflect Node* → Critiques and suggests improvements<br>
 *• Conditional Edge* → Stops execution after N iterations
 
 ### 📁 Project Structure
@@ -47,21 +47,21 @@ basic_reflection_system/
 </pre>
 
 ### ⚙️ Tech Stack
-# -Python 3.10+
-# -LangChain
-# -LangGraph
-# -Google Gemini API
-# -LangSmith (Tracing & Observability)
-# -dotenv
+### -Python 3.10+
+### -LangChain
+### -LangGraph
+### -Google Gemini API
+### -LangSmith (Tracing & Observability)
+### -dotenv
 
 ### 🔧 Setup & Installation
-# 🧩 Prerequisites
+### 🧩 Prerequisites
 Make sure you have the following installed:
-# • Python 3.9+
-# • pip
-# • Git
-# • A Google Gemini API key
-# • A LangSmith account (for tracing & observability)
+### • Python 3.9+
+### • pip
+### • Git
+### • A Google Gemini API key
+### • A LangSmith account (for tracing & observability)
 
 ### 📥 Clone the Repository
 <pre>
@@ -70,13 +70,13 @@ cd langgraph-reflection-agent
 </pre>
 
 ### 🐍 Create & Activate Virtual Environment
-# Windows
+### Windows
 <pre>
 python -m venv venv
 venv\Scripts\activate
 </pre>
 
-# Mac / Linux
+### Mac / Linux
 <pre>
 python3 -m venv venv
 source venv/bin/activate
@@ -97,7 +97,7 @@ LANGSMITH_TRACING=true
 LANGSMITH_PROJECT=My First App
 </pre>
 
-# ⚠️ Never commit .env to GitHub.
+### ⚠️ Never commit .env to GitHub.
 
 
 ### ▶️ Running the Project
@@ -105,12 +105,12 @@ LANGSMITH_PROJECT=My First App
 python Basic.py
 </pre>
 
-# Example input:
+### Example input:
 <pre>
 AI Agents taking over content creation
 </pre>
 
-# Example output:
+### Example output:
 <pre>
 Initial AI-generated tweet
 Detailed critique
@@ -149,12 +149,12 @@ Generation → Reflection → Regeneration → Termination
 • 📈 Cost optimization strategies
 
 ### 👤 Author
-# Ayush Pandey
-# B.Tech CSE (AI & ML)
-# 📍 Kanpur, India
+### Ayush Pandey
+### B.Tech CSE (AI & ML)
+### 📍 Kanpur, India
 
-# GitHub: https://github.com/Ayushjssj
-# LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
+### GitHub: https://github.com/Ayushjssj
+### LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
 
-# ⭐ If you like this project
-# Give it a ⭐ on GitHub — it helps a lot!
+### ⭐ If you like this project
+### Give it a ⭐ on GitHub — it helps a lot!
