@@ -150,6 +150,7 @@ Generation → Reflection → Regeneration → Termination
 • 🧰 Add tool calling (search, memory, RAG)<br>
 • 🧑‍🤝‍🧑 Multi-agent collaboration<br>
 • 📈 Cost optimization strategies
+
 ---
 
 ### 👤 Author
@@ -159,6 +160,11 @@ B.Tech CSE (AI & ML)<br>
 
 #### GitHub: https://github.com/Ayushjssj
 #### LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
+
+### 📄 License
+This project is licensed under the MIT License
+
+---
 
 #### ⭐ If you like this project
 #### Give it a ⭐ on GitHub — it helps a lot!
