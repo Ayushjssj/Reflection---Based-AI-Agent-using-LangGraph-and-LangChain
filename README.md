@@ -4,7 +4,7 @@
 A reflection-driven AI agent system built using LangGraph, LangChain, and Google Gemini that iteratively improves content through critique–generation loops, with full observability using LangSmith.
 This project demonstrates how to build autonomous reasoning workflows instead of single-shot LLM calls.
 
-### 🚀 Features
+### 🚀 Features:
 
 ### 🔁 Reflection Loop
 AI generates content → critiques it → regenerates improved output.
@@ -21,7 +21,7 @@ AI generates content → critiques it → regenerates improved output.
 ### 🛑 Safe Termination Logic
  Prevents infinite loops via state-length-based stopping conditions.
 
-### 🏗 Architecture Overview
+### 🏗 Architecture Overview:
 <pre>
 graph TD
     Start --> Generate
@@ -30,7 +30,7 @@ graph TD
     Generate --> End
 </pre>
 
-### Nodes
+### Nodes:
 *• Generate Node* → Produces content (Twitter-style tech post)<br>
 *• Reflect Node* → Critiques and suggests improvements<br>
 *• Conditional Edge* → Stops execution after N iterations
@@ -46,7 +46,7 @@ basic_reflection_system/
 └── README.md
 </pre>
 
-### ⚙️ Tech Stack
+### ⚙️ Tech Stack:
 ### -Python 3.10+
 ### -LangChain
 ### -LangGraph
@@ -54,7 +54,7 @@ basic_reflection_system/
 ### -LangSmith (Tracing & Observability)
 ### -dotenv
 
-### 🔧 Setup & Installation
+### 🔧 Setup & Installation:
 ### 🧩 Prerequisites
 Make sure you have the following installed:
 ### • Python 3.9+
@@ -65,8 +65,8 @@ Make sure you have the following installed:
 
 ### 📥 Clone the Repository
 <pre>
-git clone https://github.com/your-username/langgraph-reflection-agent.git
-cd langgraph-reflection-agent
+git clone https://github.com/Ayushjssj/Reflection---Based-AI-Agent-using-LangGraph-and-LangChain/tree/main
+cd Reflection---Based-AI-Agent-using-LangGraph-and-LangChain
 </pre>
 
 ### 🐍 Create & Activate Virtual Environment
@@ -149,12 +149,12 @@ Generation → Reflection → Regeneration → Termination
 • 📈 Cost optimization strategies
 
 ### 👤 Author
-### Ayush Pandey
-### B.Tech CSE (AI & ML)
-### 📍 Kanpur, India
+Ayush Pandey
+B.Tech CSE (AI & ML)
+📍 Kanpur, India
 
-### GitHub: https://github.com/Ayushjssj
-### LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
+#### GitHub: https://github.com/Ayushjssj
+#### LinkedIn: https://linkedin.com/in/ayush-pandey-a072003p/
 
-### ⭐ If you like this project
-### Give it a ⭐ on GitHub — it helps a lot!
+#### ⭐ If you like this project
+#### Give it a ⭐ on GitHub — it helps a lot!
