@@ -6,19 +6,19 @@ This project demonstrates how to build autonomous reasoning workflows instead of
 
 ### 🚀 Features:
 
-### 🔁 Reflection Loop
+#### 🔁 Reflection Loop
 AI generates content → critiques it → regenerates improved output.
 
-### 🧩 Graph-Based Orchestration (LangGraph)
+#### 🧩 Graph-Based Orchestration (LangGraph)
  Explicit control flow using nodes, edges, and conditional termination.
 
-### 🧠 LLM-Powered Reasoning
+#### 🧠 LLM-Powered Reasoning
  Uses gemini-2.5-flash for fast, high-quality generation and reflection.
 
-### 📊 Full Tracing with LangSmith
+#### 📊 Full Tracing with LangSmith
  Inspect token usage, latency, errors, and graph execution paths.
  
-### 🛑 Safe Termination Logic
+#### 🛑 Safe Termination Logic
  Prevents infinite loops via state-length-based stopping conditions.
 
 ### 🏗 Architecture Overview:
@@ -42,26 +42,25 @@ basic_reflection_system/
 ├── chains.py          # Generation & reflection chains
 ├── Basic.py           # LangGraph workflow definition
 ├── .env               # API keys (not committed)
-├── requirements.txt
 └── README.md
 </pre>
 
 ### ⚙️ Tech Stack:
-### -Python 3.10+
-### -LangChain
-### -LangGraph
-### -Google Gemini API
-### -LangSmith (Tracing & Observability)
-### -dotenv
+#### • Python 3.10+
+#### • LangChain
+#### • LangGraph
+#### • Google Gemini API
+#### • LangSmith (Tracing & Observability)
+#### • dotenv
 
 ### 🔧 Setup & Installation:
 ### 🧩 Prerequisites
 Make sure you have the following installed:
-### • Python 3.9+
-### • pip
-### • Git
-### • A Google Gemini API key
-### • A LangSmith account (for tracing & observability)
+#### • Python 3.9+
+#### • pip
+#### • Git
+#### • A Google Gemini API key
+#### • A LangSmith account (for tracing & observability)
 
 ### 📥 Clone the Repository
 <pre>
@@ -70,13 +69,13 @@ cd Reflection---Based-AI-Agent-using-LangGraph-and-LangChain
 </pre>
 
 ### 🐍 Create & Activate Virtual Environment
-### Windows
+#### Windows
 <pre>
 python -m venv venv
 venv\Scripts\activate
 </pre>
 
-### Mac / Linux
+#### Mac / Linux
 <pre>
 python3 -m venv venv
 source venv/bin/activate
@@ -149,8 +148,8 @@ Generation → Reflection → Regeneration → Termination
 • 📈 Cost optimization strategies
 
 ### 👤 Author
-Ayush Pandey
-B.Tech CSE (AI & ML)
+Ayush Pandey<br>
+B.Tech CSE (AI & ML)<br>
 📍 Kanpur, India
 
 #### GitHub: https://github.com/Ayushjssj
